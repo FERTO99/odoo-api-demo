@@ -4,11 +4,13 @@ Proyecto desarrollado durante vacaciones como parte de mi exploración autodidac
 
 ## Aprendizajes
 
+- Primera aproximación al lenguaje Python. Sintaxis, variables, funciones y manejo de módulos
 - Cómo funciona la arquitectura de módulos de Odoo
 - Qué es XML-RPC y por qué Odoo lo usa para su API externa
 - Cómo se estructuran los modelos en Odoo (`res.partner`, `execute_kw`)
 - Manejo seguro de credenciales con variables de entorno
 - Operaciones CRUD completas contra una API real
+
 
 ## ¿Qué es Odoo?
 
